@@ -1,0 +1,151 @@
+{
+    "page_setup": {
+        "top_margin_mm": 25,
+        "bottom_margin_mm": 20,
+        "left_margin_mm": 20,
+        "right_margin_mm": 20,
+        "gutter_mm": 0
+    },
+    "roles": {
+        "Title": {
+            "chinese_font": "SimHei",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 22,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "论文题目 (黑体 2号)"
+        },
+        "Heading 1": {
+            "chinese_font": "SimHei",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 18,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "各章标题 (黑体 小2号)"
+        },
+        "Heading 2": {
+            "chinese_font": "SimHei",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 14,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "各节的一级标题 (黑体 4号)"
+        },
+        "Heading 3": {
+            "chinese_font": "SimHei",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 12,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "各节的二级标题 (黑体 小4号)"
+        },
+        "Heading 4": {
+            "chinese_font": "SimHei",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 12,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "各节的三级标题 (黑体 小4号)"
+        },
+        "Abstract Title": {
+            "chinese_font": "SimHei",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 18,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "中文摘要标题 (黑体 小2号)"
+        },
+        "English Abstract Title": {
+            "chinese_font": "SimHei",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 18,
+            "bold": true,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "英文摘要标题 (Times New Roman 大写粗体 小2号)"
+        },
+        "Keywords": {
+            "chinese_font": "SimSun",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 12,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "中文关键词 (黑体/宋体 小4号)"
+        },
+        "English Keywords": {
+            "chinese_font": "SimSun",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 12,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "英文关键词 (Times New Roman 小4号)"
+        },
+        "Reference Title": {
+            "chinese_font": "SimHei",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 18,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "参考文献标题 (黑体 小2号)"
+        },
+        "Reference Content": {
+            "chinese_font": "SimSun",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 12,
+            "bold": false,
+            "alignment": "LEFT",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "参考文献内容 (宋体 小4号)"
+        },
+        "Figure Caption": {
+            "chinese_font": "SimSun",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 12,
+            "bold": false,
+            "alignment": "CENTER",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "图题 (宋体 小4号)"
+        },
+        "Table Caption": {
+            "chinese_font": "SimSun",
+            "latin_font": "Times New Roman",
+            "font_size_pt": 12,
+            "bold": false,
+            "alignment": "CENTER",
+            "first_line_indent_pt": 0,
+            "line_spacing_pt": 24,
+            "description": "表题 (宋体 小4号)"
+        },
+        "Body": {
+            "chinese_font": "SimSun",
+            "latin_font": "SimSun",
+            "font_size_pt": 12,
+            "bold": false,
+            "alignment": "JUSTIFY",
+            "first_line_indent_pt": 24,
+            "line_spacing_pt": 24,
+            "description": "正文 (宋体 小4号)"
+        }
+    }
+}
